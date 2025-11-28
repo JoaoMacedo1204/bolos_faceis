@@ -1,0 +1,160 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #D3D3D3;
+}
+
+header {
+    background-color: #A9A9A9;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    font-size: 35px;
+}
+
+.menu {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    list-style: none;
+    padding: 20px;
+    margin: 0;
+    gap: 80px;
+}
+
+.menu li a {
+    padding: 10px 20px;
+    font-size: 40px;
+    background: #333;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu li a:hover {
+    transform: translateY(-4px);
+}
+
+nav a {
+    text-decoration: none;
+    font-family: "Arial", sans-serif;
+    color: #A9A9A9;
+    padding: 10px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    transform: translateY(-3px);
+}
+
+.frase{
+    font-family: "Arial", sans-serif;
+    font-size: 26px;
+    text-align: center;
+    color: black;
+    padding: 25px 40px;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 900px;
+    margin: 10px auto;        
+    animation: aparecer 0.8s ease forwards;
+    opacity: 0;
+    background: #A9A9A9;
+}
+
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.receita-container {
+    animation: aparecer 0.8s ease forwards;
+    font-family: "Arial", sans-serif;
+    font-size: 20px;
+    max-width: 700px;
+    margin: 40px auto;
+    background: #fff7f7;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.titulo-receita {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.subtitulo-receita {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 25px;
+}
+
+.categoria {
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 22px;
+}
+
+.ingredientes li,
+.preparo li {
+    margin-bottom: 7px;
+    line-height: 1.5;
+}
+
+.ingredientes,
+.preparo {
+    padding-left: 18px;
+}
+
+body.bolomorango header{
+    color: #fff;
+    background: #FC5A8D;
+}
+
+body.bolomorango{
+    background: #FFDAE9;
+}
+
+body.bolomorango .menu li a {
+    padding: 10px 20px;
+    font-size: 40px;
+    background: #FC5A8D;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+body.bolochoco header{
+    color: #fff;
+    background: #895129;
+}
+
+body.bolochoco{
+    background: #E08543;
+}
+
+body.bolochoco .menu li a {
+    padding: 10px 20px;
+    font-size: 40px;
+    background: #895129;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
